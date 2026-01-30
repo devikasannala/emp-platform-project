@@ -1,0 +1,1 @@
+{% extends 'core/base.html' %}{% block content %}<h2>Admin Dashboard</h2><ul>{% for k,v in summary.items %}<li>{{ k }} : {{ v }}</li>{% empty %}<li>No data</li>{% endfor %}</ul>{% endblock %}
